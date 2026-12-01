@@ -1,0 +1,11 @@
+hasil postman:
+register: ![alt text](image.png)
+login: ![alt text](image-1.png)
+post komik: ![alt text](image-2.png)
+post genre: ![alt text](image-3.png)
+GET GENRE: ![alt text](image-4.png)
+put genre: ![alt text](image-5.png)
+delete: ![alt text](image-6.png)
+get komik: ![alt text](image-7.png)
+put komik: ![alt text](image-8.png)
+delete komik: ![alt text](image-9.png)
